@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         atcoder-standings-difficulty-analyzer-fix
 // @namespace    https://github.com/Rino-program/atcoder-standings-difficulty-analyzer-fix
-// @version      2026.12.18
+// @version      2026.12.18.1
 // @description  順位表の得点情報を集計し，推定 difficulty やその推移を表示します．
 // @author       iilj, Rino-program
 // @license      MIT
