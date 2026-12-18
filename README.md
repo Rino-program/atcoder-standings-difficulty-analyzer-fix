@@ -28,6 +28,12 @@ Tampermonkey などのユーザースクリプトマネージャーが必要で�
 
 ## 元バージョンからの主な変更点
 
+### ABC487での改善例
+
+AtCoder Problems の公表値との比較（7問平均誤差 65.3 → 12.0、約82%減）。
+
+![ABC487での改善](./docs/improvement-abc487.png)
+
 ### 1. 予測 AC 人数の計算修正
 
 コンテスト中の「Predicted Difficulty」の予測に使う最終 AC 人数の計算を修正しました。
