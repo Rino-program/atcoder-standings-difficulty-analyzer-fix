@@ -19,9 +19,10 @@ AtCoder の順位表ページに、問題ごとの推定 Difficulty とその推
 
 ## インストール
 
-Greasy Fork で公開予定です。
+Greasy Fork で公開しています。
 
-- Greasy Fork: 公開後に URL を追記
+- Greasy Fork: https://greasyfork.org/ja/scripts/611573-atcoder-standings-difficulty-analyzer-fix
+- ソースコード: https://github.com/Rino-program/atcoder-standings-difficulty-analyzer-fix
 
 Tampermonkey などのユーザースクリプトマネージャーが必要です。
 

@@ -11,6 +11,8 @@
 // @resource     loaders.min.css https://cdnjs.cloudflare.com/ajax/libs/loaders.css/0.1.2/loaders.min.css
 // @grant        GM_getResourceText
 // @grant        GM_addStyle
+// @downloadURL  https://update.greasyfork.org/scripts/611573/atcoder-standings-difficulty-analyzer-fix.user.js
+// @updateURL    https://update.greasyfork.org/scripts/611573/atcoder-standings-difficulty-analyzer-fix.meta.js
 // ==/UserScript==
 // Based on: https://github.com/iilj/atcoder-standings-difficulty-analyzer (MIT License, Copyright (c) iilj)
 // Modified by: Rino-program (2026.12.18)
