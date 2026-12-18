@@ -2,7 +2,20 @@
 
 AtCoder の順位表ページに、問題ごとの推定 Difficulty とその推移、Performance の推定値などを表示するユーザースクリプトです。
 
-[iilj/atcoder-standings-difficulty-analyzer](https://github.com/iilj/atcoder-standings-difficulty-analyzer)（MIT License）をベースに、Rino-program が修正・改良した派生版です。
+[iilj/atcoder-standings-difficulty-analyzer](https://github.com/iilj/atcoder-standings-difficulty-analyzer) のユーザースクリプト（JavaScript、MIT License）をベースに、Rino-program が修正・改良した非公式の派生版です。
+
+> **ライセンスに関する注意**  
+> 元リポジトリ全体が MIT License なのではなく、**元ユーザースクリプト（JavaScript）が MIT License** として公開されています。元リポジトリに含まれるモデルデータなど、JavaScript 以外の内容の権利は元の権利者に帰属します。詳細は [NOTICE.md](NOTICE.md) を参照してください。
+
+## 元開発者・元プロジェクトへの謝辞
+
+このスクリプトは、[iilj](https://github.com/iilj) さんによる [atcoder-standings-difficulty-analyzer](https://github.com/iilj/atcoder-standings-difficulty-analyzer) とそのユーザースクリプト（MIT License）をベースにしています。元プロジェクトの設計・実装・アイデアに深く感謝します。
+
+本派生版は AI コーディングにより大幅な改修を行っているため、元開発者への Pull Request は提出せず、独立した非公式フォークとして公開しています。元プロジェクトおよび元開発者を尊重し、問題や不具合の責任は Rino-program 側にあるものとします。
+
+## AI コーディングについて
+
+この派生版の修正・機能追加・ドキュメント整備には、AI コーディングエージェント **OpenCode** 上で **DeepSeek V4.1 Flash 1214**（Model ID: `deepseek-v4.1-flash`、Provider: `opencode-go`）を使用しました。
 
 ## インストール
 
@@ -59,9 +72,9 @@ Tampermonkey などのユーザースクリプトマネージャーが必要で�
 ### 6. 7問構成 ABC 向けの新しい AC 比率モデルを追加
 
 - `json/standings/abc7_100m.json` を追加
-- 従来の 100 分 ABC モデルに加え、ABC482〜ABC487 の 7 問構成の AC 比率データを収録
+- ABC482〜ABC487 の 7 問構成の AC 比率データを収録
 - 100 分 ABC では `abc7_100m.json` を優先取得し、取得できない場合は従来の `abc_100m.json` にフォールバック
-- その他のコンテスト種別・時間のモデルは従来のものを同梱
+- 元リポジトリの既存モデルは再配布せず、元リポジトリの raw URL から取得します
 
 ## 既知の制限
 
@@ -76,26 +89,24 @@ Tampermonkey などのユーザースクリプトマネージャーが必要で�
 atcoder-standings-difficulty-analyzer-fix/
 ├─ atcoder-standings-difficulty-analyzer-fix.user.js
 ├─ LICENSE
+├─ NOTICE.md
 ├─ README.md
 └─ json/
    └─ standings/
-      ├─ abc7_100m.json
-      ├─ abc_100m.json
-      ├─ abc_120m.json
-      ├─ arc_*.json
-      └─ agc_*.json
+      └─ abc7_100m.json
 ```
 
 ## モデルデータについて
 
-`json/standings/` 配下の AC 比率モデルは、元リポジトリのモデルデータと、AtCoder の公開結果および提出データから集計した AC 比率をまとめたものです。個人を特定できる情報は含みません。
+- `json/standings/abc7_100m.json` は、この派生版のために AtCoder の公開結果・提出データから集計した AC 比率データです。個人を特定できる情報は含みません。AtCoder のコンテンツ・データの権利は元の権利者に帰属します
+- それ以外の既存 AC 比率モデルは元リポジトリの URL から実行時に取得します
 
 ## ライセンス
 
 MIT License
 
-- Original work: Copyright (c) iilj
+- Original userscript (JavaScript): Copyright (c) iilj
   - https://github.com/iilj/atcoder-standings-difficulty-analyzer
 - Modifications: Copyright (c) 2026 Rino-program
 
-詳細は [LICENSE](LICENSE) を参照してください。
+詳細は [LICENSE](LICENSE) および [NOTICE.md](NOTICE.md) を参照してください。

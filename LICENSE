@@ -1,6 +1,10 @@
 MIT License
 
-Original work:
+Note: This license applies to the userscript (JavaScript) code. The original
+repository as a whole is not MIT-licensed; only its userscript JavaScript is
+provided under the MIT License. See NOTICE.md for details.
+
+Original userscript work:
 Copyright (c) iilj
 https://github.com/iilj/atcoder-standings-difficulty-analyzer
 

@@ -144,7 +144,10 @@ const getContestRatedRangeAsync = async (contestScreenName) => {
 };
 const rangeLen = (len) => Array.from({ length: len }, (v, k) => k);
 
-const BASE_URL = 'https://raw.githubusercontent.com/Rino-program/atcoder-standings-difficulty-analyzer-fix/main/json/standings';
+// 元リポジトリの既存モデルは再配布せず、元リポジトリのURLから取得する
+const BASE_URL = 'https://raw.githubusercontent.com/iilj/atcoder-standings-difficulty-analyzer/main/json/standings';
+// この派生版で追加した 7問構成ABC向けモデル
+const NEW_MODEL_BASE_URL = 'https://raw.githubusercontent.com/Rino-program/atcoder-standings-difficulty-analyzer-fix/main/json/standings';
 const fetchJson = async (url) => {
     const res = await fetch(url);
     if (!res.ok) {
@@ -171,7 +174,7 @@ const fetchContestAcRatioModel = async (contestScreenName, contestDurationMinute
             // 7問構成 ABC 向けの新しい AC 比率モデルを優先し、無ければ従来モデルにフォールバックする
             if (contestDurationMinutes === 100) {
                 try {
-                    return await fetchJson(`${BASE_URL}/abc7_${contestDurationMinutes}m.json`);
+                    return await fetchJson(`${NEW_MODEL_BASE_URL}/abc7_${contestDurationMinutes}m.json`);
                 }
                 catch (e) {
                     // 新モデルが未配置の場合は従来モデルを使う
